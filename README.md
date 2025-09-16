@@ -1,6 +1,6 @@
 # Cube Scramble
 
-点击按钮打乱，拖动魔方进行查看
+点击按钮打乱，拖动魔方进行查看。
 
 <img src="./main.png" alt="效果" width="300">
 
@@ -20,7 +20,7 @@ pycuber默认上黄下白绿前，需要将颜色映射到上黄下白红前
 ## 盲拧编码
 TODO: 棱块
 
-方法:
+算法:
 
 1. `get_next_corner_info`: 查找一个square的目标square。
 2. 从DBL缓冲块出发，勾画出路径。
@@ -33,4 +33,4 @@ TODO: 棱块
 5. 输出编码信息和翻色信息
 
 ## 贡献
-由GPT5完成，但是颜色不对，pycuber是展开魔方得到face_matrix的，可能GPT5不知道该映射关系，手动调整正确。
+由GPT5完成UI框架，但是颜色不对，pycuber是展开魔方得到face_matrix的，可能GPT5不知道该映射关系，手动调整正确。
